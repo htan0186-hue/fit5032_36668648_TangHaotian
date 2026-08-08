@@ -1,0 +1,18 @@
+{
+  "name": "fit5032-lab9-ecs-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FIT5032 Lab 9 API for ECS deployment without touching master or worker services.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "undici": "^7.16.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
