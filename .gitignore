@@ -1,7 +1,11 @@
 node_modules
 dist
 .DS_Store
+.env
+.env.*
 *.docx
 *.pdf
+*.png
 docx_render
+docx_render*/
 scripts
